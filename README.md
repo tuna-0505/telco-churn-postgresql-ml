@@ -19,3 +19,6 @@ Bu proje, telekomünikasyon sektörü müşteri verilerini ilişkisel bir verita
    ```bash
    pip install -r requirements.txt
    ```
+   5. Görsel analiz panelini (Streamlit) başlatın:
+   ```bash
+   streamlit run app.py
