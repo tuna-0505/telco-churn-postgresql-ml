@@ -22,3 +22,5 @@ Bu proje, telekomünikasyon sektörü müşteri verilerini ilişkisel bir verita
    5. Görsel analiz panelini (Streamlit) başlatın:
    ```bash
    streamlit run app.py
+## 📝 Technical Blog Post
+Read the full architectural walkthrough on Dev.to: [Building an End-to-End Customer Churn Prediction System with PostgreSQL and Python](https://dev.to/tunahan_mutlu_be7e0ea064b/building-an-end-to-end-customer-churn-prediction-system-with-postgresql-and-python-189d)
